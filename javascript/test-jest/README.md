@@ -34,4 +34,4 @@ npm test
 
 ## Author
 
-[Your Name](https://github.com/rootadbc)
+[rootadbc](https://github.com/rootadbc)
